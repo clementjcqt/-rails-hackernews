@@ -1,1 +1,31 @@
 // Specific CSS for your home-page
+.main-content {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  background-color: lighten(beige, 5%);
+
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+  }
+  h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+
+  span {
+    font-size: 0.9rem;
+    color: gray;
+  }
+}
+
+li.post-content a {
+  text-decoration: none;
+  color: black;
+
+  &:hover {
+    text-decoration: underline;
+    font-style: italic;
+  }
+}
