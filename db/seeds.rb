@@ -26,5 +26,5 @@ posts_ids.each do |post|
     score: post["score"],
     user: user
   )
-  p Post.last
+
 end
