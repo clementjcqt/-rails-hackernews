@@ -1,8 +1,9 @@
 class CommentsController < ApplicationController
-
   def create
     @post = Post.find(params[:post_id])
-    @comment = @post.comments.build(comment_params.merge(user: current_user))
+    @comment = Comment.new(comment_params)
+    @comment.post = @post
+    @comment.user = current_user
 
     if @comment.save
       redirect_to post_path(@post), notice: "Comment added."
